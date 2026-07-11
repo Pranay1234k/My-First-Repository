@@ -1,0 +1,8 @@
+Name: Nangunoori Pranay Kumar
+
+College: VNR VJIET
+
+About Me:
+I am a second-year Computer Science Engineering student.
+I am learning Git and GitHub.
+I enjoy programming and software development.
